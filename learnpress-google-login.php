@@ -14,6 +14,16 @@ define('LPG_PLUGIN_FILE', __FILE__);
 define('LPG_PLUGIN_DIR', plugin_dir_path(__FILE__));
 define('LPG_PLUGIN_URL', plugin_dir_url(__FILE__));
 
+// Check for LearnPress dependency on activation
+register_activation_hook(__FILE__, 'lpg_activation_check');
+
+function lpg_activation_check() {
+    if (!defined('LP_PLUGIN_FILE')) {
+        deactivate_plugins(plugin_basename(__FILE__));
+        wp_die(__('LearnPress Google Login requires LearnPress plugin to be installed and active.', 'lp-google-login'));
+    }
+}
+
 require_once LPG_PLUGIN_DIR . 'includes/Helpers.php';
 require_once LPG_PLUGIN_DIR . 'includes/Admin.php';
 require_once LPG_PLUGIN_DIR . 'includes/Auth.php';

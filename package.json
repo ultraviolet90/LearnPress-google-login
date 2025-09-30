@@ -1,0 +1,8 @@
+{
+  "name": "lp-google-oauth-login",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "echo 'Development mode - customize as needed for your workflow'",
+    "release": "zip -r lp-google-oauth-login.zip ."
+  }
+}
