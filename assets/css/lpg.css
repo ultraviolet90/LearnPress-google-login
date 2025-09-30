@@ -1,0 +1,15 @@
+/* Minimal styles for Google login button */
+/* Comments: English only per user's instruction */
+.lpg-google-button-wrap { margin: 12px 0; }
+.lpg-google-button { 
+  display: inline-flex; 
+  align-items: center; 
+  gap: 8px; 
+  padding: 8px 12px; 
+  border-radius: 4px; 
+  background: #1a73e8; 
+  color: #fff !important; 
+  text-decoration: none; 
+}
+.lpg-google-button:hover { opacity: 0.9; }
+.lpg-google-icon { display: inline-block; }
